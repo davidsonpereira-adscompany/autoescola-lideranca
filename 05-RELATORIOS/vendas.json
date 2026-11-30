@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-11-26T16:36-03:00",
+  "atualizado_em": "2026-11-30T20:23-03:00",
   "fonte": "Controle Diário (planilha da cliente)",
   "vendas": [
     {
@@ -334,6 +334,33 @@
       "vendas_bm": 2,
       "valor_cj": 0,
       "valor_bm": 1690.0
+    },
+    {
+      "data": "2026-11-26",
+      "vendas": 1,
+      "valor_vendido": 1850.0,
+      "vendas_cj": 0,
+      "vendas_bm": 1,
+      "valor_cj": 0,
+      "valor_bm": 1850.0
+    },
+    {
+      "data": "2026-11-27",
+      "vendas": 1,
+      "valor_vendido": 1120.0,
+      "vendas_cj": 0,
+      "vendas_bm": 1,
+      "valor_cj": 0,
+      "valor_bm": 1120.0
+    },
+    {
+      "data": "2026-11-30",
+      "vendas": 6,
+      "valor_vendido": 6086.0,
+      "vendas_cj": 0,
+      "vendas_bm": 6,
+      "valor_cj": 0,
+      "valor_bm": 6086.0
     }
   ]
 }
