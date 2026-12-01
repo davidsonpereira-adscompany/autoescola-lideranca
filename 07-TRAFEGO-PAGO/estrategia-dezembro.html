@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Estratégia de Tráfego — Dezembro 2026 — Auto Escola Liderança | ADS Company</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+  :root{--laranja:#FF5C00;--preto:#060606;--card:#111;--card-hover:#161616;--border:rgba(255,255,255,0.06);--branco:#F5F5F5;--texto:#A0A0A0;--texto2:#666;--verde:#22C55E;--amarelo:#EAB308;--azul:#3B8BFF;--roxo:#C084FC;--vermelho:#EF4444;--serif:'Playfair Display',Georgia,serif;--sans:'Inter',-apple-system,sans-serif}
+  *,*::before,*::after{margin:0;padding:0;box-sizing:border-box}html{scroll-behavior:smooth}
+  body{background:var(--preto);color:var(--branco);font-family:var(--sans);line-height:1.7;-webkit-font-smoothing:antialiased}
+  .nav-bar{position:sticky;top:0;z-index:100;background:rgba(6,6,6,0.92);backdrop-filter:blur(20px);border-bottom:1px solid var(--border);padding:12px 32px;display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+  .nav-left{display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+  .btn-voltar{display:inline-flex;align-items:center;gap:6px;background:transparent;border:1px solid rgba(255,255,255,0.12);color:var(--branco);font-size:13px;font-weight:500;padding:6px 14px;border-radius:6px;text-decoration:none;transition:all .2s}
+  .btn-voltar:hover{border-color:var(--laranja);color:var(--laranja)}
+  .nav-title{font-family:var(--serif);font-size:14px;color:var(--texto)}
+  .nav-badge{font-size:10px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--laranja)}
+  .hero{display:flex;flex-direction:column;align-items:center;text-align:center;padding:72px 32px 48px;background:radial-gradient(ellipse 80% 60% at 50% 40%,rgba(255,92,0,0.06) 0%,transparent 70%),linear-gradient(180deg,#040404 0%,#060606 100%)}
+  .hero-eyebrow{font-size:10px;letter-spacing:.25em;text-transform:uppercase;color:var(--laranja);font-weight:700;margin-bottom:20px}
+  .hero h1{font-family:var(--serif);font-size:clamp(1.8rem,4.5vw,3rem);font-weight:700;line-height:1.15;max-width:760px;margin-bottom:18px}
+  .hero h1 em{font-style:italic;color:var(--laranja)}
+  .hero-sub{font-size:15px;color:var(--texto);max-width:640px;line-height:1.7}
+  .meta-row{display:flex;gap:10px;flex-wrap:wrap;justify-content:center;margin-top:26px}
+  .meta-item{font-size:12px;color:var(--texto);border:1px solid var(--border);border-radius:20px;padding:6px 14px}
+  .meta-item b{color:var(--branco);font-weight:600}
+  .section{max-width:900px;margin:0 auto;padding:48px 32px}
+  .section+.section{border-top:1px solid var(--border)}
+  .section-num{font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--laranja);font-weight:700;margin-bottom:6px}
+  .section h2{font-family:var(--serif);font-size:clamp(1.3rem,3vw,1.7rem);line-height:1.2;margin-bottom:6px}
+  .section h2 em{font-style:italic;color:var(--laranja)}
+  .section>p{color:var(--texto);font-size:14px;margin-bottom:22px}
+  .grupo{font-size:11px;letter-spacing:.15em;text-transform:uppercase;color:var(--texto2);font-weight:700;margin:26px 0 10px;display:flex;align-items:center;gap:10px}
+  .grupo::after{content:"";flex:1;height:1px;background:var(--border)}
+  .kpis{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-bottom:8px}
+  .kpi{background:var(--card);border:1px solid var(--border);border-radius:14px;padding:16px 18px}
+  .kpi .l{font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--texto2);font-weight:700}
+  .kpi .v{font-family:var(--serif);font-size:1.6rem;line-height:1.2;margin-top:4px}
+  .kpi .s{font-size:12px;color:var(--texto);margin-top:2px}
+  table.t{width:100%;border-collapse:collapse;font-size:13.5px;margin:6px 0 10px}
+  table.t th{font-size:10.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--texto2);text-align:left;padding:8px 10px;border-bottom:1px solid var(--border)}
+  table.t td{padding:10px;border-bottom:1px solid var(--border);vertical-align:top;color:var(--branco)}
+  table.t td.m{color:var(--texto);font-size:12.5px}
+  table.t tr.tot td{font-weight:700;background:rgba(255,255,255,.02)}
+  .tag{display:inline-block;font-size:10px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;padding:2px 9px;border-radius:20px;border:1px solid}
+  .tag-ok{color:var(--verde);border-color:rgba(34,197,94,.3);background:rgba(34,197,94,.08)}
+  .tag-at{color:var(--amarelo);border-color:rgba(234,179,8,.3);background:rgba(234,179,8,.08)}
+  .tag-no{color:var(--vermelho);border-color:rgba(239,68,68,.3);background:rgba(239,68,68,.08)}
+  .tag-az{color:var(--azul);border-color:rgba(59,139,255,.3);background:rgba(59,139,255,.08)}
+  .tag-rx{color:var(--roxo);border-color:rgba(192,132,252,.3);background:rgba(192,132,252,.08)}
+  .doc-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+  .bloco{background:var(--card);border:1px solid var(--border);border-radius:16px;padding:20px 22px}
+  .bloco .et{font-size:10px;letter-spacing:.15em;text-transform:uppercase;color:var(--laranja);font-weight:700;margin-bottom:6px}
+  .bloco h3{font-family:var(--serif);font-weight:400;font-size:1.1rem;margin-bottom:8px}
+  .bloco p,.bloco li{font-size:13.5px;color:var(--texto)}
+  .bloco ul{padding-left:18px}
+  .bloco li{margin-bottom:4px}
+  .bloco strong{color:var(--branco);font-weight:600}
+  .bloco:only-child{grid-column:1/-1}
+  .full{grid-column:1/-1}
+  .destaque{background:rgba(255,92,0,.07);border:1px solid rgba(255,92,0,.25);border-radius:14px;padding:16px 20px;font-size:14px;color:var(--branco);margin:16px 0}
+  .destaque strong{color:var(--laranja)}
+  .timeline{display:flex;flex-direction:column;gap:0;margin-top:6px}
+  .ti{display:grid;grid-template-columns:120px 1fr;gap:16px;padding:14px 0;border-bottom:1px solid var(--border)}
+  .ti .d{font-family:var(--serif);font-size:1rem;color:var(--laranja)}
+  .ti .x{font-size:13.5px;color:var(--texto)}
+  .ti .x strong{color:var(--branco);font-weight:600}
+  .check{list-style:none;padding:0}
+  .check li{display:flex;gap:12px;align-items:flex-start;padding:10px 0;border-bottom:1px solid var(--border);font-size:13.5px;color:var(--texto)}
+  .check li::before{content:"";width:16px;height:16px;border:1.5px solid rgba(255,255,255,.25);border-radius:4px;flex-shrink:0;margin-top:5px}
+  .check li strong{color:var(--branco);font-weight:600}
+  .check code{font-family:ui-monospace,Menlo,monospace;font-size:12px;background:rgba(255,255,255,.06);padding:1px 6px;border-radius:4px;color:var(--branco)}
+  a.link{color:var(--laranja);text-decoration:none}a.link:hover{text-decoration:underline}
+  .doc-footer{max-width:900px;margin:0 auto;padding:40px 32px;border-top:1px solid var(--border);text-align:center;font-size:12px;color:var(--texto2)}
+  @media(max-width:768px){.nav-bar{padding:10px 16px}.hero{padding:56px 20px 36px}.section{padding:36px 20px}.doc-grid{grid-template-columns:1fr}.kpis{grid-template-columns:1fr 1fr}.ti{grid-template-columns:1fr;gap:4px}table.t{font-size:12.5px}table.t td,table.t th{padding:8px 6px}}
+  @media(max-width:480px){.hero h1{font-size:1.5rem}.nav-title{display:none}}
+</style>
+</head>
+<body>
+<nav class="nav-bar"><div class="nav-left"><a href="index.html" class="btn-voltar">&#8592; TRÁFEGO PAGO</a><span class="nav-title">Dezembro 2026 · Estratégia de campanha</span></div><span class="nav-badge">ADS Company</span></nav>
+
+<header class="hero">
+  <p class="hero-eyebrow">Dezembro 2026 · O último mês do ano</p>
+  <h1>Estratégia de tráfego: <em>o presente que dura a vida toda</em></h1>
+  <p class="hero-sub">A Black terminou em 30/11 com o melhor mês da história da campanha. Dezembro tem quatro coisas que novembro não tinha: o 13º no bolso, o Natal, as férias de quem acabou de fazer 18 anos e a virada do ano. A estratégia usa cada uma delas na semana certa, com a mesma verba.</p>
+  <div class="meta-row">
+    <span class="meta-item">Orçamento <b>R$ 36 por dia</b> (igual a novembro)</span>
+    <span class="meta-item">Virada <b>quinta 03/12, 9h</b></span>
+    <span class="meta-item">Evento <b>Natal da Liderança, sáb 12/12</b></span>
+    <span class="meta-item">Fim <b>quinta 31/12</b></span>
+  </div>
+</header>
+
+<section class="section" id="novembro">
+  <p class="section-num">01 · O que novembro ensinou</p>
+  <h2>Resultado de 01 a 30/11, <em>em números simples</em></h2>
+  <p>Números do Gerenciador e da planilha de Controle Diário preenchida pela equipe. A Black entrou no ar em 03/11 e saiu em 30/11, com o Café da Black no último dia.</p>
+  <div class="kpis">
+    <div class="kpi"><div class="l">Investido</div><div class="v">R$ 1.082</div><div class="s">R$ 900 no WhatsApp + R$ 182 em visitas ao perfil</div></div>
+    <div class="kpi"><div class="l">Conversas no WhatsApp</div><div class="v">238</div><div class="s">quase 8 por dia</div></div>
+    <div class="kpi"><div class="l">Custo por conversa</div><div class="v">R$ 3,78</div><div class="s">outubro: R$ 5,13</div></div>
+    <div class="kpi"><div class="l">Matrículas registradas</div><div class="v">42</div><div class="s">9 em Coração de Jesus · 33 em Brasília de Minas</div></div>
+    <div class="kpi"><div class="l">Valor matriculado</div><div class="v">R$ 38.914</div><div class="s">R$ 36 de retorno para cada R$ 1 investido</div></div>
+    <div class="kpi"><div class="l">Custo por matrícula</div><div class="v">R$ 26</div><div class="s">outubro: R$ 59</div></div>
+  </div>
+  <div class="destaque"><strong>Outubro para novembro:</strong> de 13 para 42 matrículas e de R$ 21 mil para R$ 39 mil, com a mesma verba. O Café da Black de 30/11 fechou 6 matrículas e R$ 6.086 em Brasília de Minas, num único dia.</div>
+
+  <div class="grupo">Por unidade</div>
+  <table class="t">
+    <thead><tr><th>Grupo de anúncios</th><th>Investido</th><th>Conversas</th><th>Custo por conversa</th><th>Leitura</th></tr></thead>
+    <tbody>
+      <tr><td>Coração de Jesus</td><td>R$ 449,11</td><td>122</td><td>R$ 3,68</td><td><span class="tag tag-ok">Mais conversas</span></td></tr>
+      <tr><td>Brasília de Minas</td><td>R$ 450,64</td><td>116</td><td>R$ 3,89</td><td><span class="tag tag-ok">Mais matrículas (33)</span></td></tr>
+      <tr><td>Visitas ao perfil do Instagram</td><td>R$ 182,08</td><td>573 visitas</td><td>R$ 0,32 por visita</td><td><span class="tag tag-at">Barato, mas sem rastro de matrícula</span></td></tr>
+    </tbody>
+  </table>
+  <div class="destaque"><strong>Atenção em Coração de Jesus:</strong> 122 conversas e só 9 matrículas lançadas, nenhuma depois de 19/11. Ou o atendimento não está fechando ou a planilha não está sendo preenchida. Precisa de resposta da unidade antes de dezembro andar.</div>
+
+  <div class="grupo">Por anúncio (os que receberam verba)</div>
+  <table class="t">
+    <thead><tr><th>Anúncio</th><th>Onde</th><th>Conversas</th><th>Custo por conversa</th><th>O que fica para dezembro</th></tr></thead>
+    <tbody>
+      <tr><td>AD 21 · Black Carro</td><td class="m">CJ</td><td>63</td><td>R$ 3,25</td><td><span class="tag tag-ok">Vira a peça de carro de Natal</span></td></tr>
+      <tr><td>AD 20 · Black Geral</td><td class="m">CJ + BM</td><td>61</td><td>R$ 3,50</td><td><span class="tag tag-ok">Vira a peça geral de Natal</span></td></tr>
+      <tr><td>AD 24 · Ônibus e carreta</td><td class="m">CJ + BM</td><td>23</td><td>R$ 3,02</td><td><span class="tag tag-ok">Continua, com gancho de 2027</span></td></tr>
+      <tr><td>AD 17 · Categorias D e E (peça da Priscila)</td><td class="m">CJ + BM</td><td>21</td><td>R$ 3,93</td><td><span class="tag tag-az">Fica como peça de apoio</span></td></tr>
+      <tr><td>AD 27 · Vídeo do Samuel</td><td class="m">CJ + BM</td><td>24</td><td>R$ 4,95</td><td><span class="tag tag-at">Cansou em 10 dias. Vídeo novo em dezembro</span></td></tr>
+      <tr><td>AD 23 · Carro e moto</td><td class="m">CJ</td><td>8</td><td>R$ 2,69</td><td><span class="tag tag-at">Bom custo, pouca entrega</span></td></tr>
+      <tr><td>AD 25 · Aprovados</td><td class="m">BM</td><td>6</td><td>R$ 5,91</td><td><span class="tag tag-no">Sai</span></td></tr>
+      <tr><td>AD 26 · Última semana</td><td class="m">CJ + BM</td><td>6</td><td>R$ 2,86</td><td><span class="tag tag-at">Entrou tarde (26/11). Em dezembro a urgência entra no dia 26</span></td></tr>
+      <tr><td>AD 29 · Vídeo do Café</td><td class="m">CJ + BM</td><td>1</td><td>R$ 17,65</td><td><span class="tag tag-no">Três dias não bastam. Convite de evento precisa de uma semana</span></td></tr>
+    </tbody>
+  </table>
+
+  <div class="grupo">As cinco lições</div>
+  <div class="doc-grid">
+    <div class="bloco"><div class="et">1</div><h3>Peça com objeto claro vence</h3><p>"Carro", "ônibus e carreta" e "geral" trouxeram 147 das 238 conversas. Quem vê o anúncio precisa se reconhecer na primeira palavra.</p></div>
+    <div class="bloco"><div class="et">2</div><h3>Vídeo cansa em dez dias</h3><p>O vídeo da Black foi o melhor de BM na primeira semana e o pior na terceira. Em dezembro, dois vídeos, com troca no meio do mês.</p></div>
+    <div class="bloco"><div class="et">3</div><h3>Evento vende no dia</h3><p>Seis matrículas no Café, todas em Brasília de Minas. O convite precisa de uma semana de antecedência e de gente respondendo "quero ir" no WhatsApp.</p></div>
+    <div class="bloco"><div class="et">4</div><h3>Urgência funciona, se entrar a tempo</h3><p>A peça de última semana custou R$ 2,86 por conversa, mas rodou quatro dias. Em dezembro ela entra no dia 26, com uma semana inteira.</p></div>
+    <div class="bloco full"><div class="et">5</div><h3>Conversa não é matrícula</h3><p>Coração de Jesus gerou mais conversas e registrou quatro vezes menos matrículas que Brasília de Minas. O anúncio fez a parte dele. O que decide o mês é o atendimento nos primeiros 15 minutos e o convite para a visita, como está na <a class="link" href="estrategia-presencial.html">estratégia presencial</a>.</p></div>
+  </div>
+</section>
+
+<section class="section" id="dezembro">
+  <p class="section-num">02 · O que dezembro tem de diferente</p>
+  <h2>Quatro motivos para <em>decidir agora</em></h2>
+  <p>Na Black o motivo era o desconto. Em dezembro o motivo é a vida da pessoa. A campanha fala com quatro situações reais, cada uma na semana em que ela acontece.</p>
+  <div class="doc-grid">
+    <div class="bloco"><div class="et">01 a 20/12</div><h3>O 13º chegou</h3><p>É o mês em que o adulto que adiou a CNH o ano inteiro tem dinheiro na mão. A mensagem: "o 13º deste ano pode ser a sua carteira". Sem falar preço no anúncio; a condição vai no WhatsApp.</p></div>
+    <div class="bloco"><div class="et">01 a 23/12</div><h3>Presente de Natal que dura a vida toda</h3><p>Pais e avós de quem fez 18 anos em 2026. A CNH como presente: a família paga, o jovem começa nas férias. É a peça de Natal da campanha.</p></div>
+    <div class="bloco"><div class="et">Dezembro e janeiro</div><h3>Férias de quem fez 18</h3><p>Quem terminou o ensino médio tem tempo livre para o curso teórico e as aulas práticas agora. Em fevereiro volta a correria. O argumento: "começa nas férias, termina antes das aulas".</p></div>
+    <div class="bloco"><div class="et">26 a 31/12</div><h3>Comece 2027 habilitado</h3><p>A semana das promessas de ano novo. Quem decide em dezembro faz a prova no começo do ano. Peça de urgência real: última turma do ano, matrícula ainda em 2026.</p></div>
+  </div>
+  <div class="destaque"><strong>Dias 24, 25 e 31:</strong> os anúncios continuam no ar. Muita empresa pausa nessas datas, o leilão fica mais barato e as pessoas estão no celular. O que para é a postagem orgânica, não a campanha.</div>
+</section>
+
+<section class="section" id="pecas">
+  <p class="section-num">03 · As peças de dezembro</p>
+  <h2>Sete anúncios, <em>AD 30 a AD 36</em></h2>
+  <p>Mesma campanha, mesmos dois grupos, mesma verba. Fotos reais da autoescola com o mesmo padrão visual da Black, trocando o preto e amarelo da Black por um clima de fim de ano, sem perder a identidade. Nenhuma peça mostra preço.</p>
+  <table class="t">
+    <thead><tr><th>Peça</th><th>Gancho</th><th>Onde</th><th>Quando</th></tr></thead>
+    <tbody>
+      <tr><td><strong>AD 30 · Presente de Natal</strong></td><td class="m">"Este Natal, dê um presente que dura a vida toda: a CNH." Foto de aluno aprovado com a família ou com o instrutor.</td><td>CJ + BM</td><td>03 a 23/12</td></tr>
+      <tr><td><strong>AD 31 · O 13º virou carteira</strong></td><td class="m">"Seu 13º pode sair dirigindo em 2027. Chama no WhatsApp e veja a condição de dezembro." Foto do carro de aula na frente da unidade.</td><td>CJ + BM</td><td>03 a 20/12</td></tr>
+      <tr><td><strong>AD 32 · Carro, versão Natal</strong></td><td class="m">Herdeiro do AD 21, o campeão de novembro. "Quer tirar a carteira de carro? Dezembro é o mês de começar." Mesma foto, selo novo.</td><td>CJ</td><td>03 a 31/12</td></tr>
+      <tr><td><strong>AD 33 · Ônibus e carreta em 2027</strong></td><td class="m">Herdeiro do AD 24. "Já tem a carteira e quer trabalhar com ônibus ou carreta em 2027? Começa agora." Foto da categoria E.</td><td>CJ + BM</td><td>03 a 31/12</td></tr>
+      <tr><td><strong>AD 34 · Natal da Liderança</strong></td><td class="m">Convite do evento de sábado 12/12: café, sorteio e condição do dia nas duas unidades. Imagem + vídeo do Samuel e do Gabriel.</td><td>CJ + BM</td><td>05 a 12/12</td></tr>
+      <tr><td><strong>AD 35 · Comece 2027 habilitado</strong></td><td class="m">"Última turma do ano. Quem se matricula até 31/12 começa 2027 com a CNH encaminhada." Peça de urgência.</td><td>CJ + BM</td><td>26 a 31/12</td></tr>
+      <tr><td><strong>AD 36 · Vídeo: aprovados de 2026</strong></td><td class="m">Retrospectiva em 20 segundos: fotos dos aprovados do ano com o Samuel ou o Gabriel narrando. Prova social para a segunda quinzena.</td><td>CJ + BM + perfil</td><td>15 a 31/12</td></tr>
+    </tbody>
+  </table>
+  <div class="doc-grid">
+    <div class="bloco"><div class="et">Saudação do WhatsApp</div><ul>
+      <li><strong>Natal e 13º:</strong> "Olá! Vi o anúncio de dezembro e quero saber a condição para tirar a CNH."</li>
+      <li><strong>Ônibus e carreta:</strong> "Olá! Quero saber mais sobre a categoria D ou E para 2027."</li>
+      <li><strong>Natal da Liderança:</strong> "Olá! Vi o convite do Natal da Liderança e quero confirmar presença no sábado 12/12."</li>
+      <li><strong>Comece 2027:</strong> "Olá! Quero garantir minha vaga na última turma do ano."</li>
+    </ul></div>
+    <div class="bloco"><div class="et">Visitas ao perfil (R$ 6 por dia)</div><p>Continua com a mesma verba. Até 14/12 roda o vídeo do Samuel de outubro; a partir de 15/12 entra o vídeo dos aprovados de 2026 (AD 36). Em janeiro a gente decide se esse grupo continua ou se os R$ 6 vão para o WhatsApp.</p></div>
+  </div>
+</section>
+
+<section class="section" id="natal">
+  <p class="section-num">04 · Natal da Liderança</p>
+  <h2>Sábado 12/12, <em>nas duas unidades</em></h2>
+  <p>Segundo evento presencial, com o que o Café ensinou: convite uma semana antes, vídeo dos porta-vozes, confirmação pelo WhatsApp e matrícula na hora. Programação completa na <a class="link" href="estrategia-presencial.html#eventos">estratégia presencial</a>.</p>
+  <div class="timeline">
+    <div class="ti"><div class="d">Até qui 03/12</div><div class="x"><strong>Autoescola define</strong> a condição do dia (ex.: brinde + facilidade no pagamento) e o sorteio (uma aula avulsa, por exemplo). Sem isso o convite não sobe.</div></div>
+    <div class="ti"><div class="d">Sáb 05/12</div><div class="x"><strong>Convite sobe</strong> como anúncio (AD 34) e no feed dos dois perfis. Grupo VIP recebe o convite em texto.</div></div>
+    <div class="ti"><div class="d">Seg 07/12</div><div class="x"><strong>Vídeo do convite</strong> gravado pelo Samuel e pelo Gabriel entra no anúncio e nos stories. Roteiro pronto na página de roteiros.</div></div>
+    <div class="ti"><div class="d">Sex 11/12</div><div class="x"><strong>"Amanhã tem"</strong> nos stories e no grupo VIP. Equipe manda mensagem individual para quem conversou em novembro e não fechou.</div></div>
+    <div class="ti"><div class="d">Sáb 12/12</div><div class="x"><strong>Evento</strong> das 8h às 12h: café, carro e moto no pátio, instrutores de plantão, folha de presença, sorteio às 11h30. Stories ao vivo. Matrículas lançadas na planilha no mesmo dia.</div></div>
+    <div class="ti"><div class="d">Seg 14/12</div><div class="x"><strong>Leitura</strong> do evento na parcial: quantos vieram, quantos fecharam. Mensagem de agradecimento à lista do café.</div></div>
+  </div>
+</section>
+
+<section class="section" id="calendario">
+  <p class="section-num">05 · Calendário da campanha</p>
+  <h2>Dezembro, <em>semana a semana</em></h2>
+  <div class="timeline">
+    <div class="ti"><div class="d">01 e 02/12</div><div class="x"><strong>Ponte.</strong> Peças da Black pausadas em 01/12. Até as peças de dezembro ficarem prontas, voltam as peças de outubro que funcionavam: vídeo do Samuel, aprovados e moto, com o AD 17.</div></div>
+    <div class="ti"><div class="d">Qui 03/12</div><div class="x"><strong>Virada de dezembro, 7h às 9h.</strong> Sobem AD 30, 31, 32 e 33. Saem as peças de ponte. AD 17 fica.</div></div>
+    <div class="ti"><div class="d">05 a 12/12</div><div class="x"><strong>Semana do Natal da Liderança.</strong> AD 34 entra em 05/12 com imagem e em 07/12 com vídeo. Evento sábado 12/12.</div></div>
+    <div class="ti"><div class="d">Seg 14/12</div><div class="x"><strong>Rotação.</strong> Sai AD 34. Leitura do evento. Peça com custo acima de R$ 8 por conversa é pausada.</div></div>
+    <div class="ti"><div class="d">Ter 15/12</div><div class="x"><strong>Vídeo dos aprovados (AD 36)</strong> entra nos dois grupos e na campanha de visitas ao perfil.</div></div>
+    <div class="ti"><div class="d">Seg 21/12</div><div class="x"><strong>Rotação.</strong> AD 31 (13º) sai. AD 30 (Natal) roda até 23/12.</div></div>
+    <div class="ti"><div class="d">24 e 25/12</div><div class="x"><strong>Anúncios no ar, postagem parada.</strong> Saem AD 30 e AD 31 na noite de 23/12. Ficam AD 32, 33 e 36.</div></div>
+    <div class="ti"><div class="d">Sáb 26/12</div><div class="x"><strong>Comece 2027 (AD 35)</strong> entra nos dois grupos e vira a peça principal até 31/12.</div></div>
+    <div class="ti"><div class="d">Seg 04/01</div><div class="x"><strong>Virada de janeiro.</strong> Férias de quem fez 18 e evento "Primeira habilitação 2027" de 16/01. Planejamento sai em 28/12.</div></div>
+  </div>
+</section>
+
+<section class="section" id="regras">
+  <p class="section-num">06 · Regras e metas</p>
+  <h2>Como a campanha é <em>acompanhada</em></h2>
+  <div class="doc-grid">
+    <div class="bloco"><div class="et">Regras</div><ul>
+      <li><strong>Verba:</strong> R$ 36 por dia, sem mexer. R$ 15 por unidade e R$ 6 no perfil.</li>
+      <li><strong>Preço:</strong> nunca no anúncio. A condição de dezembro vai no WhatsApp.</li>
+      <li><strong>Termômetro:</strong> até R$ 5 por conversa está ótimo; entre R$ 5 e R$ 8, observar; acima de R$ 8 com mais de R$ 25 gastos, pausar.</li>
+      <li><strong>Rotação:</strong> toda segunda-feira, pelo painel. Peça nova entra, peça cansada sai.</li>
+      <li><strong>Resposta:</strong> toda conversa respondida em até 15 minutos, com convite para a visita.</li>
+    </ul></div>
+    <div class="bloco"><div class="et">Metas de dezembro</div><ul>
+      <li><strong>Conversas:</strong> 240 (igual a novembro).</li>
+      <li><strong>Custo por conversa:</strong> até R$ 4.</li>
+      <li><strong>Matrículas:</strong> 50, sendo 30 em Brasília de Minas e 20 em Coração de Jesus. Novembro fez 42.</li>
+      <li><strong>Natal da Liderança:</strong> 15 visitas e 5 matrículas por unidade.</li>
+      <li><strong>Valor matriculado:</strong> R$ 45 mil.</li>
+    </ul></div>
+  </div>
+  <div class="destaque"><strong>Leitura honesta:</strong> dezembro tem Natal e virada no meio, e as duas últimas semanas costumam render menos conversa. Por isso a meta de matrícula fica em 50, não em 80. Se a primeira quinzena vier no ritmo de novembro, a gente revê para cima em 15/12.</div>
+</section>
+
+<section class="section" id="autoescola">
+  <p class="section-num">07 · O que precisa da autoescola</p>
+  <h2>Cinco coisas <em>até quinta 03/12</em></h2>
+  <ul class="check">
+    <li><strong>Condição de dezembro:</strong> o que a pessoa ganha ao fechar este mês (brinde, facilidade de pagamento, aula extra). É o que o atendimento vai dizer no WhatsApp quando a peça de Natal e do 13º trouxer gente.</li>
+    <li><strong>Natal da Liderança (12/12):</strong> confirmar a data nas duas unidades, o horário (8h às 12h) e o que será sorteado.</li>
+    <li><strong>Dois vídeos curtos:</strong> convite do Natal (Samuel e Gabriel, até 06/12) e retrospectiva dos aprovados de 2026 (até 13/12). Roteiros saem junto com as peças.</li>
+    <li><strong>Fotos dos aprovados do ano</strong> com autorização de imagem, para a peça de Natal e o vídeo de retrospectiva.</li>
+    <li><strong>Planilha de Coração de Jesus:</strong> lançar as matrículas de 20 a 30/11. Hoje a unidade aparece com zero desde o dia 19.</li>
+  </ul>
+</section>
+
+<section class="section" id="execucao">
+  <p class="section-num">08 · Execução</p>
+  <h2>O que já foi feito e <em>o que vem</em></h2>
+  <ul class="check">
+    <li><strong>Feito em 01/12, 9h:</strong> pausadas todas as peças da Black (AD 20 a 29) nos dois grupos e o vídeo da Black no perfil. Religadas as peças de ponte: AD 13 vídeo (CJ, BM e perfil), AD 15 aprovados (CJ) e AD 18 moto (BM). AD 17 continua. Verba intacta.</li>
+    <li><strong>02/12:</strong> produção das peças AD 30 a AD 35 e dos roteiros dos dois vídeos, para aprovação do Davidson.</li>
+    <li><strong>03/12, 7h às 9h:</strong> virada de dezembro no Gerenciador. Nomes: <code>AD 30 - NATAL PRESENTE</code>, <code>AD 31 - DECIMO TERCEIRO</code>, <code>AD 32 - CARRO NATAL</code>, <code>AD 33 - ONIBUS E CARRETA 2027</code>, <code>AD 34 - NATAL DA LIDERANCA</code>, <code>AD 35 - COMECE 2027</code>, <code>AD 36 - APROVADOS 2026 VIDEO</code>.</li>
+    <li><strong>Toda segunda:</strong> rotação pelo painel e parcial no grupo.</li>
+  </ul>
+</section>
+
+<footer class="doc-footer">Auto Escola Liderança · Estratégia de Tráfego Pago · Dezembro 2026 · ADS Company</footer>
+</body>
+</html>
