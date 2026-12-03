@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-11-30T20:23-03:00",
+  "atualizado_em": "2026-12-03T07:09-03:00",
   "fonte": "Controle Diário (planilha da cliente)",
   "vendas": [
     {
@@ -319,48 +319,66 @@
     },
     {
       "data": "2026-11-23",
-      "vendas": 4,
-      "valor_vendido": 4600.0,
-      "vendas_cj": 0,
+      "vendas": 5,
+      "valor_vendido": 6000.0,
+      "vendas_cj": 1,
       "vendas_bm": 4,
-      "valor_cj": 0,
+      "valor_cj": 1400.0,
       "valor_bm": 4600.0
     },
     {
       "data": "2026-11-25",
-      "vendas": 2,
-      "valor_vendido": 1690.0,
-      "vendas_cj": 0,
+      "vendas": 5,
+      "valor_vendido": 6424.08,
+      "vendas_cj": 3,
       "vendas_bm": 2,
-      "valor_cj": 0,
+      "valor_cj": 4734.08,
       "valor_bm": 1690.0
     },
     {
       "data": "2026-11-26",
-      "vendas": 1,
-      "valor_vendido": 1850.0,
-      "vendas_cj": 0,
+      "vendas": 2,
+      "valor_vendido": 2412.99,
+      "vendas_cj": 1,
       "vendas_bm": 1,
-      "valor_cj": 0,
+      "valor_cj": 562.99,
       "valor_bm": 1850.0
     },
     {
       "data": "2026-11-27",
-      "vendas": 1,
-      "valor_vendido": 1120.0,
-      "vendas_cj": 0,
+      "vendas": 2,
+      "valor_vendido": 1320.0,
+      "vendas_cj": 1,
       "vendas_bm": 1,
-      "valor_cj": 0,
+      "valor_cj": 200.0,
       "valor_bm": 1120.0
     },
     {
       "data": "2026-11-30",
-      "vendas": 6,
-      "valor_vendido": 6086.0,
-      "vendas_cj": 0,
+      "vendas": 11,
+      "valor_vendido": 11058.01,
+      "vendas_cj": 5,
       "vendas_bm": 6,
-      "valor_cj": 0,
+      "valor_cj": 4972.01,
       "valor_bm": 6086.0
+    },
+    {
+      "data": "2026-12-01",
+      "vendas": 4,
+      "valor_vendido": 2513.21,
+      "vendas_cj": 3,
+      "vendas_bm": 1,
+      "valor_cj": 2213.21,
+      "valor_bm": 300.0
+    },
+    {
+      "data": "2026-12-02",
+      "vendas": 2,
+      "valor_vendido": 1110.0,
+      "vendas_cj": 0,
+      "vendas_bm": 2,
+      "valor_cj": 0,
+      "valor_bm": 1110.0
     }
   ]
 }
