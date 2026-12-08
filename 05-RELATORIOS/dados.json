@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-07T07:10-03:00",
+  "atualizado_em": "2026-12-08T07:10:00-03:00",
   "fonte": "Gerenciador de Anúncios (Meta) — conta 1114773581250921 · leitura via Windsor.ai até a Meta liberar o conector",
   "campanha": {
     "id": "120254021728130249",
@@ -1614,53 +1614,79 @@
     },
     {
       "data": "2026-12-06",
-      "investido": 33.58,
+      "investido": 33.61,
       "conversas": 3,
-      "alcance": 5766,
-      "impressoes": 6878,
-      "cliques": 54,
-      "engajamentos": 395,
+      "alcance": 5774,
+      "impressoes": 6884,
+      "cliques": 55,
+      "engajamentos": 396,
       "campanhas": {
         "CJ | Coração de Jesus": {
-          "investido": 12.86,
+          "investido": 12.87,
           "conversas": 1,
-          "alcance": 2392
+          "alcance": 2395
         },
         "BM | Brasília de Minas": {
-          "investido": 13.28,
+          "investido": 13.3,
           "conversas": 2,
-          "alcance": 2552
+          "alcance": 2559
         },
         "IG | Visitas ao perfil": {
           "investido": 7.44,
           "conversas": 0,
-          "alcance": 1117
+          "alcance": 1119
         }
       }
     },
     {
       "data": "2026-12-07",
-      "investido": 1.65,
-      "conversas": 0,
-      "alcance": 327,
-      "impressoes": 405,
-      "cliques": 2,
-      "engajamentos": 23,
+      "investido": 47.01,
+      "conversas": 7,
+      "alcance": 6405,
+      "impressoes": 8092,
+      "cliques": 58,
+      "engajamentos": 341,
       "campanhas": {
         "CJ | Coração de Jesus": {
-          "investido": 0.68,
-          "conversas": 0,
-          "alcance": 145
+          "investido": 20.44,
+          "conversas": 3,
+          "alcance": 3054
         },
         "BM | Brasília de Minas": {
-          "investido": 0.66,
-          "conversas": 0,
-          "alcance": 146
+          "investido": 21.05,
+          "conversas": 4,
+          "alcance": 2921
         },
         "IG | Visitas ao perfil": {
-          "investido": 0.31,
+          "investido": 5.52,
           "conversas": 0,
-          "alcance": 59
+          "alcance": 996
+        }
+      }
+    },
+    {
+      "data": "2026-12-08",
+      "investido": 2.6,
+      "conversas": 1,
+      "alcance": 350,
+      "impressoes": 403,
+      "cliques": 4,
+      "engajamentos": 22,
+      "campanhas": {
+        "CJ | Coração de Jesus": {
+          "investido": 1.18,
+          "conversas": 1,
+          "alcance": 143
+        },
+        "BM | Brasília de Minas": {
+          "investido": 0.98,
+          "conversas": 0,
+          "alcance": 129
+        },
+        "IG | Visitas ao perfil": {
+          "investido": 0.44,
+          "conversas": 0,
+          "alcance": 78
         }
       }
     }
@@ -1669,31 +1695,31 @@
     {
       "id": "120254021728140249",
       "nome": "CJ | Coração de Jesus",
-      "investido": 900.44,
-      "conversas": 210,
-      "alcance": 25385,
-      "impressoes": 147352,
-      "cliques": 898,
+      "investido": 921.39,
+      "conversas": 214,
+      "alcance": 25881,
+      "impressoes": 151127,
+      "cliques": 937,
       "status": "ACTIVE"
     },
     {
       "id": "120254022219800249",
       "nome": "BM | Brasília de Minas",
-      "investido": 901.74,
-      "conversas": 229,
-      "alcance": 30292,
-      "impressoes": 157863,
-      "cliques": 978,
+      "investido": 923.13,
+      "conversas": 233,
+      "alcance": 30442,
+      "impressoes": 161086,
+      "cliques": 993,
       "status": "ACTIVE"
     },
     {
       "id": "120254054880830249",
       "nome": "IG | Visitas ao perfil",
-      "investido": 353.51,
+      "investido": 359.16,
       "conversas": 1,
-      "alcance": 26918,
-      "impressoes": 71662,
-      "cliques": 1118,
+      "alcance": 27118,
+      "impressoes": 72760,
+      "cliques": 1125,
       "status": "ACTIVE"
     }
   ],
@@ -1966,10 +1992,10 @@
       "id": "120254054759260249",
       "nome": "BM · AD 13 - VIDEO",
       "grupo": "BM",
-      "investido": 106.15,
+      "investido": 106.16,
       "conversas": 27,
       "alcance": 8990,
-      "impressoes": 16203,
+      "impressoes": 16205,
       "cliques": 71,
       "status": "ACTIVE"
     },
@@ -1977,10 +2003,10 @@
       "id": "120254054832750249",
       "nome": "CJ · AD 13 - VIDEO",
       "grupo": "CJ",
-      "investido": 125.15,
+      "investido": 125.16,
       "conversas": 26,
       "alcance": 8247,
-      "impressoes": 16384,
+      "impressoes": 16387,
       "cliques": 65,
       "status": "ACTIVE"
     },
@@ -1988,11 +2014,11 @@
       "id": "120254054880810249",
       "nome": "IG · AD 13 - VIDEO",
       "grupo": "IG",
-      "investido": 191.53,
+      "investido": 197.18,
       "conversas": 1,
-      "alcance": 20026,
-      "impressoes": 43998,
-      "cliques": 578,
+      "alcance": 20295,
+      "impressoes": 45096,
+      "cliques": 585,
       "status": "ACTIVE"
     },
     {
@@ -2010,11 +2036,11 @@
       "id": "120254144170520249",
       "nome": "CJ · AD 15 - APROVADOS (CLIENTE)",
       "grupo": "CJ",
-      "investido": 121.71,
-      "conversas": 12,
-      "alcance": 8987,
-      "impressoes": 20398,
-      "cliques": 157,
+      "investido": 138.64,
+      "conversas": 16,
+      "alcance": 10109,
+      "impressoes": 23594,
+      "cliques": 194,
       "status": "ACTIVE"
     },
     {
@@ -2032,11 +2058,11 @@
       "id": "120254144170680249",
       "nome": "CJ · AD 17 - CAT D E E (CLIENTE)",
       "grupo": "CJ",
-      "investido": 200.72,
+      "investido": 204.73,
       "conversas": 60,
-      "alcance": 10708,
-      "impressoes": 33916,
-      "cliques": 222,
+      "alcance": 10821,
+      "impressoes": 34492,
+      "cliques": 224,
       "status": "ACTIVE"
     },
     {
@@ -2054,22 +2080,22 @@
       "id": "120254144170790249",
       "nome": "BM · AD 18 - CAT A MOTO (CLIENTE)",
       "grupo": "BM",
-      "investido": 147.91,
-      "conversas": 37,
-      "alcance": 12837,
-      "impressoes": 25530,
-      "cliques": 145,
+      "investido": 164.62,
+      "conversas": 39,
+      "alcance": 13513,
+      "impressoes": 27848,
+      "cliques": 156,
       "status": "ACTIVE"
     },
     {
       "id": "120254144171080249",
       "nome": "BM · AD 17 - CAT D E E (CLIENTE)",
       "grupo": "BM",
-      "investido": 110.8,
-      "conversas": 26,
-      "alcance": 8901,
-      "impressoes": 23598,
-      "cliques": 143,
+      "investido": 115.47,
+      "conversas": 28,
+      "alcance": 9203,
+      "impressoes": 24501,
+      "cliques": 147,
       "status": "ACTIVE"
     },
     {
@@ -2324,7 +2350,8 @@
     "2026-12-04T07:10-03:00",
     "2026-12-05T07:08-03:00",
     "2026-12-06T07:10:00-03:00",
-    "2026-12-07T07:10-03:00"
+    "2026-12-07T07:10-03:00",
+    "2026-12-08T07:10:00-03:00"
   ],
-  "leitura": "<strong>O tráfego pago continua trazendo gente para conversar no WhatsApp com bom custo.</strong> Desde 07/10 já foram investidos R$ 2.155,69 e geradas 440 conversas no WhatsApp, a R$ 4,90 cada; ontem foram R$ 33,58 investidos e 3 conversas, a R$ 11,19 cada. A unidade de Brasília de Minas está um pouco na frente e o anúncio “CAT D e E” de Coração de Jesus é o que mais traz gente agora — vale manter o investimento como está e seguir dando força a esse anúncio."
+  "leitura": "<strong>O investimento continua trazendo conversas no WhatsApp a um custo baixo.</strong> Desde o início (07/10) já foram investidos R$ 2.203,68 e geradas 448 conversas no WhatsApp; ontem (07/12) foram R$ 47,01 investidos e 7 conversas, custo por conversa de aproximadamente R$ 6,72. Brasília de Minas segue na frente em conversas, com o anúncio ativo \"CAT D E E\" trazendo o maior número de pessoas interessadas. Próximo passo: manter o investimento como está e continuar acompanhando os anúncios de melhor desempenho."
 }
