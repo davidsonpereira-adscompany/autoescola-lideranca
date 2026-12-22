@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-21T07:10:00-03:00",
+  "atualizado_em": "2026-12-22T07:05:00-03:00",
   "fonte": "Gerenciador de Anúncios (Meta) — conta 1114773581250921 · leitura via Windsor.ai até a Meta liberar o conector",
   "campanha": {
     "id": "120254021728130249",
@@ -1736,7 +1736,7 @@
       "engajamentos": 329,
       "campanhas": {
         "CJ | Coração de Jesus": {
-          "investido": 12.0,
+          "investido": 12,
           "conversas": 1,
           "alcance": 1714
         },
@@ -1884,7 +1884,7 @@
     },
     {
       "data": "2026-12-16",
-      "investido": 39.0,
+      "investido": 39,
       "conversas": 7,
       "alcance": 6466,
       "impressoes": 7777,
@@ -1988,10 +1988,10 @@
     },
     {
       "data": "2026-12-20",
-      "investido": 17.12,
+      "investido": 17.13,
       "conversas": 0,
-      "alcance": 3678,
-      "impressoes": 4023,
+      "alcance": 3679,
+      "impressoes": 4026,
       "cliques": 49,
       "engajamentos": 384,
       "campanhas": {
@@ -2001,40 +2001,66 @@
           "alcance": 1225
         },
         "BM | Brasília de Minas": {
-          "investido": 4.75,
+          "investido": 4.76,
           "conversas": 0,
           "alcance": 1292
         },
         "IG | Visitas ao perfil": {
           "investido": 7.07,
           "conversas": 0,
-          "alcance": 1292
+          "alcance": 1294
         }
       }
     },
     {
       "data": "2026-12-21",
-      "investido": 0.97,
-      "conversas": 0,
-      "alcance": 98,
-      "impressoes": 107,
-      "cliques": 0,
-      "engajamentos": 29,
+      "investido": 49.56,
+      "conversas": 10,
+      "alcance": 5785,
+      "impressoes": 7384,
+      "cliques": 60,
+      "engajamentos": 442,
       "campanhas": {
         "CJ | Coração de Jesus": {
-          "investido": 0.09,
-          "conversas": 0,
-          "alcance": 4
+          "investido": 21.8,
+          "conversas": 3,
+          "alcance": 2612
         },
         "BM | Brasília de Minas": {
-          "investido": 0.04,
-          "conversas": 0,
-          "alcance": 3
+          "investido": 20.72,
+          "conversas": 6,
+          "alcance": 2294
         },
         "IG | Visitas ao perfil": {
-          "investido": 0.84,
+          "investido": 7.04,
+          "conversas": 1,
+          "alcance": 1320
+        }
+      }
+    },
+    {
+      "data": "2026-12-22",
+      "investido": 7.51,
+      "conversas": 0,
+      "alcance": 749,
+      "impressoes": 884,
+      "cliques": 7,
+      "engajamentos": 30,
+      "campanhas": {
+        "CJ | Coração de Jesus": {
+          "investido": 3.35,
           "conversas": 0,
-          "alcance": 93
+          "alcance": 293
+        },
+        "BM | Brasília de Minas": {
+          "investido": 3.83,
+          "conversas": 0,
+          "alcance": 411
+        },
+        "IG | Visitas ao perfil": {
+          "investido": 0.33,
+          "conversas": 0,
+          "alcance": 77
         }
       }
     }
@@ -2043,31 +2069,31 @@
     {
       "id": "120254021728140249",
       "nome": "CJ | Coração de Jesus",
-      "investido": 1101.73,
-      "conversas": 238,
-      "alcance": 28418,
-      "impressoes": 181311,
-      "cliques": 1094,
+      "investido": 1126.79,
+      "conversas": 241,
+      "alcance": 28838,
+      "impressoes": 184981,
+      "cliques": 1110,
       "status": "ACTIVE"
     },
     {
       "id": "120254022219800249",
       "nome": "BM | Brasília de Minas",
-      "investido": 1101.61,
-      "conversas": 251,
-      "alcance": 33779,
-      "impressoes": 192103,
-      "cliques": 1134,
+      "investido": 1126.13,
+      "conversas": 257,
+      "alcance": 34292,
+      "impressoes": 195258,
+      "cliques": 1154,
       "status": "ACTIVE"
     },
     {
       "id": "120254054880830249",
       "nome": "IG | Visitas ao perfil",
-      "investido": 437.54,
-      "conversas": 1,
-      "alcance": 30957,
-      "impressoes": 87326,
-      "cliques": 1356,
+      "investido": 444.07,
+      "conversas": 2,
+      "alcance": 31326,
+      "impressoes": 88665,
+      "cliques": 1387,
       "status": "ACTIVE"
     }
   ],
@@ -2076,7 +2102,7 @@
       "id": "120254022219710249",
       "nome": "BM · AD 02",
       "grupo": "BM",
-      "investido": 0.0,
+      "investido": 0,
       "conversas": 0,
       "alcance": 0,
       "impressoes": 0,
@@ -2087,7 +2113,7 @@
       "id": "120254021954210249",
       "nome": "CJ · AD 07",
       "grupo": "CJ",
-      "investido": 0.0,
+      "investido": 0,
       "conversas": 0,
       "alcance": 0,
       "impressoes": 0,
@@ -2098,7 +2124,7 @@
       "id": "120254021972210249",
       "nome": "CJ · AD 10",
       "grupo": "CJ",
-      "investido": 0.0,
+      "investido": 0,
       "conversas": 0,
       "alcance": 0,
       "impressoes": 0,
@@ -2109,7 +2135,7 @@
       "id": "120254022219770249",
       "nome": "BM · AD 10",
       "grupo": "BM",
-      "investido": 0.0,
+      "investido": 0,
       "conversas": 0,
       "alcance": 0,
       "impressoes": 0,
@@ -2120,7 +2146,7 @@
       "id": "120254021975490249",
       "nome": "CJ · AD 11",
       "grupo": "CJ",
-      "investido": 0.0,
+      "investido": 0,
       "conversas": 0,
       "alcance": 0,
       "impressoes": 0,
@@ -2131,7 +2157,7 @@
       "id": "120254021915750249",
       "nome": "CJ · AD 02",
       "grupo": "CJ",
-      "investido": 0.0,
+      "investido": 0,
       "conversas": 0,
       "alcance": 0,
       "impressoes": 0,
@@ -2142,7 +2168,7 @@
       "id": "120254022219750249",
       "nome": "BM · AD 06",
       "grupo": "BM",
-      "investido": 0.0,
+      "investido": 0,
       "conversas": 0,
       "alcance": 0,
       "impressoes": 0,
@@ -2153,7 +2179,7 @@
       "id": "120254022219820249",
       "nome": "BM · AD 05",
       "grupo": "BM",
-      "investido": 0.0,
+      "investido": 0,
       "conversas": 0,
       "alcance": 0,
       "impressoes": 0,
@@ -2164,7 +2190,7 @@
       "id": "120254021938590249",
       "nome": "CJ · AD 05",
       "grupo": "CJ",
-      "investido": 0.0,
+      "investido": 0,
       "conversas": 0,
       "alcance": 0,
       "impressoes": 0,
@@ -2175,7 +2201,7 @@
       "id": "120254022219720249",
       "nome": "BM · AD 04",
       "grupo": "BM",
-      "investido": 0.0,
+      "investido": 0,
       "conversas": 0,
       "alcance": 0,
       "impressoes": 0,
@@ -2186,7 +2212,7 @@
       "id": "120254021935710249",
       "nome": "CJ · AD 04",
       "grupo": "CJ",
-      "investido": 0.0,
+      "investido": 0,
       "conversas": 0,
       "alcance": 0,
       "impressoes": 0,
@@ -2197,7 +2223,7 @@
       "id": "120254022219760249",
       "nome": "BM · AD 08",
       "grupo": "BM",
-      "investido": 0.0,
+      "investido": 0,
       "conversas": 0,
       "alcance": 0,
       "impressoes": 0,
@@ -2208,7 +2234,7 @@
       "id": "120254021946210249",
       "nome": "CJ · AD 06",
       "grupo": "CJ",
-      "investido": 0.0,
+      "investido": 0,
       "conversas": 0,
       "alcance": 0,
       "impressoes": 0,
@@ -2219,7 +2245,7 @@
       "id": "120254022219790249",
       "nome": "BM · AD 12",
       "grupo": "BM",
-      "investido": 0.0,
+      "investido": 0,
       "conversas": 0,
       "alcance": 0,
       "impressoes": 0,
@@ -2245,7 +2271,7 @@
       "conversas": 1,
       "alcance": 98,
       "impressoes": 135,
-      "cliques": 0,
+      "cliques": 1,
       "status": "PAUSED"
     },
     {
@@ -2256,7 +2282,7 @@
       "conversas": 5,
       "alcance": 1860,
       "impressoes": 3134,
-      "cliques": 0,
+      "cliques": 22,
       "status": "PAUSED"
     },
     {
@@ -2267,7 +2293,7 @@
       "conversas": 0,
       "alcance": 901,
       "impressoes": 1408,
-      "cliques": 0,
+      "cliques": 16,
       "status": "PAUSED"
     },
     {
@@ -2278,14 +2304,14 @@
       "conversas": 0,
       "alcance": 1597,
       "impressoes": 2238,
-      "cliques": 0,
+      "cliques": 23,
       "status": "PAUSED"
     },
     {
       "id": "120254022219730249",
       "nome": "BM · AD 01",
       "grupo": "BM",
-      "investido": 0.0,
+      "investido": 0,
       "conversas": 0,
       "alcance": 7,
       "impressoes": 7,
@@ -2300,7 +2326,7 @@
       "conversas": 0,
       "alcance": 61,
       "impressoes": 77,
-      "cliques": 0,
+      "cliques": 2,
       "status": "PAUSED"
     },
     {
@@ -2311,7 +2337,7 @@
       "conversas": 2,
       "alcance": 374,
       "impressoes": 522,
-      "cliques": 0,
+      "cliques": 5,
       "status": "PAUSED"
     },
     {
@@ -2322,7 +2348,7 @@
       "conversas": 3,
       "alcance": 895,
       "impressoes": 1344,
-      "cliques": 0,
+      "cliques": 10,
       "status": "PAUSED"
     },
     {
@@ -2333,51 +2359,51 @@
       "conversas": 5,
       "alcance": 2097,
       "impressoes": 3812,
-      "cliques": 0,
+      "cliques": 27,
       "status": "PAUSED"
     },
     {
       "id": "120254054759260249",
       "nome": "BM · AD 13 - VIDEO",
       "grupo": "BM",
-      "investido": 136.04,
+      "investido": 137.58,
       "conversas": 31,
-      "alcance": 10530,
-      "impressoes": 20232,
-      "cliques": 0,
+      "alcance": 10572,
+      "impressoes": 20416,
+      "cliques": 82,
       "status": "ACTIVE"
     },
     {
       "id": "120254054832750249",
       "nome": "CJ · AD 13 - VIDEO",
       "grupo": "CJ",
-      "investido": 141.89,
-      "conversas": 28,
-      "alcance": 8944,
-      "impressoes": 18602,
-      "cliques": 0,
+      "investido": 143.01,
+      "conversas": 29,
+      "alcance": 8957,
+      "impressoes": 18717,
+      "cliques": 75,
       "status": "ACTIVE"
     },
     {
       "id": "120254054880810249",
       "nome": "IG · AD 13 - VIDEO",
       "grupo": "IG",
-      "investido": 275.56,
-      "conversas": 1,
-      "alcance": 25240,
-      "impressoes": 59662,
-      "cliques": 0,
+      "investido": 282.09,
+      "conversas": 2,
+      "alcance": 25634,
+      "impressoes": 61001,
+      "cliques": 847,
       "status": "ACTIVE"
     },
     {
       "id": "120254144167570249",
       "nome": "CJ · AD 14 - SAMUEL (CLIENTE)",
       "grupo": "CJ",
-      "investido": 89.77,
-      "conversas": 18,
-      "alcance": 8724,
-      "impressoes": 17253,
-      "cliques": 0,
+      "investido": 107.84,
+      "conversas": 19,
+      "alcance": 9597,
+      "impressoes": 19905,
+      "cliques": 105,
       "status": "ACTIVE"
     },
     {
@@ -2388,7 +2414,7 @@
       "conversas": 23,
       "alcance": 12215,
       "impressoes": 34083,
-      "cliques": 0,
+      "cliques": 262,
       "status": "PAUSED"
     },
     {
@@ -2399,18 +2425,18 @@
       "conversas": 0,
       "alcance": 387,
       "impressoes": 646,
-      "cliques": 0,
+      "cliques": 1,
       "status": "PAUSED"
     },
     {
       "id": "120254144170680249",
       "nome": "CJ · AD 17 - CAT D E E (CLIENTE)",
       "grupo": "CJ",
-      "investido": 253.97,
-      "conversas": 66,
-      "alcance": 12468,
-      "impressoes": 42848,
-      "cliques": 0,
+      "investido": 259.84,
+      "conversas": 67,
+      "alcance": 12649,
+      "impressoes": 43751,
+      "cliques": 261,
       "status": "ACTIVE"
     },
     {
@@ -2421,18 +2447,18 @@
       "conversas": 2,
       "alcance": 1212,
       "impressoes": 1800,
-      "cliques": 0,
+      "cliques": 10,
       "status": "PAUSED"
     },
     {
       "id": "120254144170790249",
       "nome": "BM · AD 18 - CAT A MOTO (CLIENTE)",
       "grupo": "BM",
-      "investido": 243.25,
-      "conversas": 48,
-      "alcance": 16955,
-      "impressoes": 41488,
-      "cliques": 0,
+      "investido": 253.25,
+      "conversas": 50,
+      "alcance": 17153,
+      "impressoes": 42529,
+      "cliques": 220,
       "status": "ACTIVE"
     },
     {
@@ -2443,18 +2469,18 @@
       "conversas": 28,
       "alcance": 10550,
       "impressoes": 29785,
-      "cliques": 0,
+      "cliques": 163,
       "status": "PAUSED"
     },
     {
       "id": "120254144171350249",
       "nome": "BM · AD 15 - APROVADOS (CLIENTE)",
       "grupo": "BM",
-      "investido": 156.02,
-      "conversas": 32,
-      "alcance": 13159,
-      "impressoes": 30326,
-      "cliques": 0,
+      "investido": 169,
+      "conversas": 36,
+      "alcance": 13917,
+      "impressoes": 32256,
+      "cliques": 264,
       "status": "ACTIVE"
     },
     {
@@ -2465,7 +2491,7 @@
       "conversas": 12,
       "alcance": 3808,
       "impressoes": 7663,
-      "cliques": 0,
+      "cliques": 49,
       "status": "PAUSED"
     },
     {
@@ -2476,7 +2502,7 @@
       "conversas": 50,
       "alcance": 10370,
       "impressoes": 29621,
-      "cliques": 0,
+      "cliques": 176,
       "status": "PAUSED"
     },
     {
@@ -2487,7 +2513,7 @@
       "conversas": 63,
       "alcance": 10934,
       "impressoes": 36546,
-      "cliques": 0,
+      "cliques": 207,
       "status": "PAUSED"
     },
     {
@@ -2498,7 +2524,7 @@
       "conversas": 3,
       "alcance": 1227,
       "impressoes": 2503,
-      "cliques": 0,
+      "cliques": 13,
       "status": "PAUSED"
     },
     {
@@ -2509,7 +2535,7 @@
       "conversas": 8,
       "alcance": 1820,
       "impressoes": 4374,
-      "cliques": 0,
+      "cliques": 28,
       "status": "PAUSED"
     },
     {
@@ -2520,7 +2546,7 @@
       "conversas": 1,
       "alcance": 531,
       "impressoes": 758,
-      "cliques": 0,
+      "cliques": 8,
       "status": "PAUSED"
     },
     {
@@ -2531,7 +2557,7 @@
       "conversas": 0,
       "alcance": 307,
       "impressoes": 367,
-      "cliques": 0,
+      "cliques": 1,
       "status": "PAUSED"
     },
     {
@@ -2542,7 +2568,7 @@
       "conversas": 6,
       "alcance": 3418,
       "impressoes": 7067,
-      "cliques": 0,
+      "cliques": 52,
       "status": "PAUSED"
     },
     {
@@ -2553,7 +2579,7 @@
       "conversas": 1,
       "alcance": 483,
       "impressoes": 689,
-      "cliques": 0,
+      "cliques": 3,
       "status": "PAUSED"
     },
     {
@@ -2564,7 +2590,7 @@
       "conversas": 5,
       "alcance": 1489,
       "impressoes": 2479,
-      "cliques": 0,
+      "cliques": 14,
       "status": "PAUSED"
     },
     {
@@ -2575,7 +2601,7 @@
       "conversas": 9,
       "alcance": 4102,
       "impressoes": 7758,
-      "cliques": 0,
+      "cliques": 32,
       "status": "PAUSED"
     },
     {
@@ -2586,7 +2612,7 @@
       "conversas": 15,
       "alcance": 5349,
       "impressoes": 9607,
-      "cliques": 0,
+      "cliques": 39,
       "status": "PAUSED"
     },
     {
@@ -2597,7 +2623,7 @@
       "conversas": 0,
       "alcance": 13249,
       "impressoes": 27664,
-      "cliques": 0,
+      "cliques": 540,
       "status": "PAUSED"
     },
     {
@@ -2608,7 +2634,7 @@
       "conversas": 2,
       "alcance": 917,
       "impressoes": 1618,
-      "cliques": 0,
+      "cliques": 8,
       "status": "PAUSED"
     },
     {
@@ -2619,7 +2645,7 @@
       "conversas": 21,
       "alcance": 3829,
       "impressoes": 9935,
-      "cliques": 0,
+      "cliques": 72,
       "status": "PAUSED"
     },
     {
@@ -2630,7 +2656,7 @@
       "conversas": 1,
       "alcance": 1191,
       "impressoes": 1548,
-      "cliques": 0,
+      "cliques": 9,
       "status": "PAUSED"
     },
     {
@@ -2641,12 +2667,11 @@
       "conversas": 0,
       "alcance": 892,
       "impressoes": 1131,
-      "cliques": 0,
+      "cliques": 4,
       "status": "PAUSED"
     }
   ],
   "atualizacoes": [
-    "2026-10-19T07:05:43-03:00",
     "2026-10-20T07:10:00-03:00",
     "2026-10-21T07:06:00-03:00",
     "2026-10-22T07:06:00-03:00",
@@ -2705,7 +2730,8 @@
     "2026-12-17T07:07:00-03:00",
     "2026-12-18T07:09-03:00",
     "2026-12-20T07:08:00-03:00",
-    "2026-12-21T07:10:00-03:00"
+    "2026-12-21T07:10:00-03:00",
+    "2026-12-22T07:05:00-03:00"
   ],
-  "leitura": "<strong>O custo por conversa segue saudável, em R$ 5,39 desde o início da campanha.</strong> Entre 07/10 e ontem foram investidos R$ 2.640,88 e geradas 490 conversas no WhatsApp — ontem o investimento foi de R$ 17,12, sem novas conversas no dia; Brasília de Minas segue levemente à frente de Coração de Jesus, e o anúncio que mais traz gente continua sendo o \"CAT D e E\", de Coração de Jesus. Próximo passo: manter os anúncios atuais ativos e seguir acompanhando de perto."
+  "leitura": "<strong>De 07/10 até ontem, a conta investiu R$ 2.696,99 e gerou 500 conversas iniciadas no WhatsApp, a um custo médio de R$ 5,39 por conversa.</strong> Ontem foram R$ 49,56 investidos e 10 conversas (custo de R$ 4,96 cada). A unidade Brasília de Minas e o anúncio \"AD 17 - CAT D E E (CLIENTE)\" são os que mais trazem gente até agora. Próximo passo: manter o ritmo atual e seguir acompanhando o custo por conversa nos próximos dias."
 }
